@@ -7,7 +7,6 @@ const NAV_LINKS = [
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
   { label: "Skills", href: "#skills" },
-  { label: "Chat", href: "#portfolio-chat" },
 ];
 
 export function Navbar() {

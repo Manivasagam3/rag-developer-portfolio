@@ -38,10 +38,3 @@ The chat works without Ollama by using its portfolio-content fallback. To enable
 - `OLLAMA_EMBED_MODEL`: embedding model name (defaults to `nomic-embed-text`).
 
 Pull both configured models on the Ollama host. Keep any service credentials in Vercel environment variables, not in source control.
-
-The contact form delivers messages to the portfolio email using Resend. Add these environment variables in Vercel:
-
-- `RESEND_API_KEY`: an API key from your Resend account.
-- `CONTACT_FROM_EMAIL`: a sender address on a domain verified with Resend.
-
-The form replies to the visitor using their submitted email address. Until these variables are configured, it displays a direct email link instead of pretending the message was sent.
